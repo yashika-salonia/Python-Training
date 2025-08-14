@@ -1,0 +1,31 @@
+pip- package installer python
+
+~ we can install with pip but uv is much faster
+
+uv installation ->
+>>> pip install uv
+
+virtual environment ->
+>>> uv venv .venv
+2.Activation - 
+    >>> cd .venv -> cd .Scripts -> ./activate
+    OR
+    >>> .venv\Scripts\activate
+	
+~ to buypass error during venv creation
+Set-ExecutionPolicy
+-Scope Process
+-ExecutionPolicy Resources
+
+Django installation
+>>> uv pip install django
+
+~ to check version
+>>> django-admin --version
+
+~ create django project
+>>> django-admin startproject <project-name>
+
+~ to run the project
+>>> cd <project-name>
+>>> python manage.py runserver
