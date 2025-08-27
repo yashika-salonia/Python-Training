@@ -42,5 +42,3 @@ cmds to make project (1st cmd) & (2nd cmd) app:
 
 ~ creating superuser
  python manage.py createsuperuser
-
-~ to create table
