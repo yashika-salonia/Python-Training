@@ -29,3 +29,18 @@ Django installation
 ~ to run the project
 >>> cd <project-name>
 >>> python manage.py runserver
+
+~ to create app
+python manage.py startapp <app_name>
+
+~ to make migration after create a new app named lab_02
+cmds to make project (1st cmd) & (2nd cmd) app:
+1. django-admin startproject lab_02 & cd lab_02 
+2. python manage.py startapp enroll
+3. python manage.py makemigrations
+4. python manage.py migrate
+
+~ creating superuser
+ python manage.py createsuperuser
+
+~ to create table

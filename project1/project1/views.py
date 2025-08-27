@@ -3,7 +3,7 @@ from django.shortcuts import render
 
 def home(request):
     # return HttpResponse("this is my home page")
-    return render(request,'index.html')
+    return render(request,'demo.html')
 
 def about(request):
     return HttpResponse("this is my about page")
@@ -16,3 +16,6 @@ def help(request):
 
 # def html_page(request):
 #     return render(request,'index.html')
+
+def dtl(requeat):
+    return render(request,'index.html')

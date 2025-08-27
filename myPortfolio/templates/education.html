@@ -2,37 +2,100 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="{% static 'styles.css' %}">
-</head>
-<body>
-    <h1>Education</h1>
-    <table border="1">
-        <thead>
-            <tr>
-                <th>Degree</th>
-                <th>Institution</th>
-                <th>Year</th>
-                <th>Grade/Percentage</th>
-            </tr>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Education</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-gradient-to-r from-gray-900 via-gray-800 to-black text-white min-h-screen flex flex-col items-center"
+  >
+    <!-- Navbar -->
+    <nav
+      class="w-full bg-gray-900 bg-opacity-90 backdrop-blur-md shadow-lg sticky top-0 z-50"
+    >
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <!-- Logo -->
+        <h3
+          class="text-2xl font-bold tracking-wide text-indigo-400 hover:text-pink-400 transition duration-300"
+        >
+          My Portfolio
+        </h3>
+
+        <!-- Nav Links -->
+        <ul class="flex space-x-8 text-lg font-medium">
+          <li>
+            <a
+              href="{% url 'education' %}"
+              class="hover:text-indigo-400 transition duration-300 {% if request.resolver_match.url_name == 'education' %}text-pink-400 underline{% endif %}"
+              >Education</a
+            >
+          </li>
+          <li>
+            <a
+              href="{% url 'skills' %}"
+              class="hover:text-indigo-400 transition duration-300 {% if request.resolver_match.url_name == 'skills' %}text-pink-400 underline{% endif %}"
+              >Skills</a
+            >
+          </li>
+          <li>
+            <a
+              href="{% url 'projects' %}"
+              class="hover:text-indigo-400 transition duration-300 {% if request.resolver_match.url_name == 'projects' %}text-pink-400 underline{% endif %}"
+              >Projects</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Page Title -->
+    <h1
+      class="text-4xl font-bold mb-10 bg-gradient-to-r from-indigo-400 to-pink-400 text-transparent bg-clip-text"
+    >
+      My Education
+    </h1>
+
+    <!-- Education Table -->
+    <div class="overflow-x-auto w-11/12 md:w-3/4 lg:w-2/3">
+      <table
+        class="min-w-full border border-gray-700 rounded-lg overflow-hidden shadow-lg"
+      >
+        <thead class="bg-gray-800 text-indigo-400">
+          <tr>
+            <th class="py-3 px-6 text-left">Degree</th>
+            <th class="py-3 px-6 text-left">Institution</th>
+            <th class="py-3 px-6 text-left">Year</th>
+            <th class="py-3 px-6 text-left">Grade / Percentage</th>
+          </tr>
         </thead>
-        <tbody>
-            <tr>
-                <td>Bachelor of Science</td>
-                <td>ABC University</td>
-                <td>2022</td>
-                <td>85%</td>
-            </tr>
-            <tr>
-                <td>High School</td>
-                <td>XYZ School</td>
-                <td>2018</td>
-                <td>90%</td>
-            </tr>
+        <tbody class="divide-y divide-gray-700 bg-gray-900">
+          <tr class="hover:bg-gray-800 transition duration-300">
+            <td class="py-3 px-6">B.Tech (CSE)</td>
+            <td class="py-3 px-6">ABC University</td>
+            <td class="py-3 px-6">2022 – 2026</td>
+            <td class="py-3 px-6">Ongoing</td>
+          </tr>
+          <tr class="hover:bg-gray-800 transition duration-300">
+            <td class="py-3 px-6">Higher Secondary (12th)</td>
+            <td class="py-3 px-6">XYZ School</td>
+            <td class="py-3 px-6">2022</td>
+            <td class="py-3 px-6">90%</td>
+          </tr>
+          <tr class="hover:bg-gray-800 transition duration-300">
+            <td class="py-3 px-6">Secondary (10th)</td>
+            <td class="py-3 px-6">XYZ School</td>
+            <td class="py-3 px-6">2020</td>
+            <td class="py-3 px-6">92%</td>
+          </tr>
         </tbody>
-    </table>
-</body>
+      </table>
+    </div>
+  </body>
 </html>

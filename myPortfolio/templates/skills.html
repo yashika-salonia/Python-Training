@@ -2,21 +2,117 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="{% static 'styles.css' %}">
-</head>
-<body>
-    <h1>Skills</h1>
-    <ul>
-        <li>Python</li>
-        <li>Django</li>
-        <li>JavaScript</li>
-        <li>HTML/CSS</li>
-        <li>Git</li>
-        <li>React</li>
-    </ul>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skills</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-gradient-to-r from-gray-900 via-gray-800 to-black text-white min-h-screen flex flex-col items-center"
+  >
+    <!-- Navbar -->
+    <nav
+      class="w-full bg-gray-900 bg-opacity-90 backdrop-blur-md shadow-lg sticky top-0 z-50"
+    >
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <!-- Logo -->
+        <h3
+          class="text-2xl font-bold tracking-wide text-indigo-400 hover:text-pink-400 transition duration-300"
+        >
+          My Portfolio
+        </h3>
+
+        <!-- Nav Links -->
+        <ul class="flex space-x-8 text-lg font-medium">
+          <li>
+            <a
+              href="{% url 'education' %}"
+              class="hover:text-indigo-400 transition duration-300 {% if request.resolver_match.url_name == 'education' %}text-pink-400 underline{% endif %}"
+              >Education</a
+            >
+          </li>
+          <li>
+            <a
+              href="{% url 'skills' %}"
+              class="hover:text-indigo-400 transition duration-300 {% if request.resolver_match.url_name == 'skills' %}text-pink-400 underline{% endif %}"
+              >Skills</a
+            >
+          </li>
+          <li>
+            <a
+              href="{% url 'projects' %}"
+              class="hover:text-indigo-400 transition duration-300 {% if request.resolver_match.url_name == 'projects' %}text-pink-400 underline{% endif %}"
+              >Projects</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Page Title -->
+    <h1
+      class="text-4xl font-bold mb-10 bg-gradient-to-r from-indigo-400 to-pink-400 text-transparent bg-clip-text"
+    >
+      My Skills
+    </h1>
+
+    <!-- Skills Grid -->
+    <div
+      class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 w-11/12 md:w-3/4 lg:w-2/3"
+    >
+      <!-- Skill Card -->
+      <div
+        class="bg-gray-800 p-6 rounded-xl shadow-lg hover:bg-gray-700 transition duration-300 text-center"
+      >
+        <span class="text-3xl">🐍</span>
+        <h3 class="mt-3 text-lg font-semibold">Python</h3>
+      </div>
+
+      <div
+        class="bg-gray-800 p-6 rounded-xl shadow-lg hover:bg-gray-700 transition duration-300 text-center"
+      >
+        <span class="text-3xl">🌐</span>
+        <h3 class="mt-3 text-lg font-semibold">Django</h3>
+      </div>
+
+      <div
+        class="bg-gray-800 p-6 rounded-xl shadow-lg hover:bg-gray-700 transition duration-300 text-center"
+      >
+        <span class="text-3xl">⚡</span>
+        <h3 class="mt-3 text-lg font-semibold">JavaScript</h3>
+      </div>
+
+      <div
+        class="bg-gray-800 p-6 rounded-xl shadow-lg hover:bg-gray-700 transition duration-300 text-center"
+      >
+        <span class="text-3xl">🎨</span>
+        <h3 class="mt-3 text-lg font-semibold">HTML / CSS</h3>
+      </div>
+
+      <div
+        class="bg-gray-800 p-6 rounded-xl shadow-lg hover:bg-gray-700 transition duration-300 text-center"
+      >
+        <span class="text-3xl">🔧</span>
+        <h3 class="mt-3 text-lg font-semibold">Git</h3>
+      </div>
+
+      <div
+        class="bg-gray-800 p-6 rounded-xl shadow-lg hover:bg-gray-700 transition duration-300 text-center"
+      >
+        <span class="text-3xl">⚛️</span>
+        <h3 class="mt-3 text-lg font-semibold">React</h3>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-10 text-gray-400 text-sm">
+      © 2025 Yashika Salonia | Skills Showcase
+    </footer>
+  </body>
 </html>
